@@ -1,0 +1,97 @@
+# =========================================
+# 🧠 UNIVERSAL GITIGNORE for FULLSTACK PROJECTS
+# Covers Node.js, React (Vite), Firebase, Cloudinary
+# =========================================
+
+# ===== Node.js / Backend =====
+node_modules/
+**/node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+package-lock.json
+.env
+.env.local
+.env.production
+.env.development
+.env.test
+*.pem
+*.key
+*.crt
+*.csr
+*.p12
+*.jks
+*.bak
+
+# ===== Build and Output =====
+dist/
+build/
+.vite/
+.cache/
+coverage/
+tmp/
+temp/
+logs/
+*.log
+*.tmp
+*.pid
+
+# ===== Firebase / Cloudinary =====
+serviceAccountKey.json
+firebase-debug.log
+.firebaserc
+.firebase/
+.cloudinary/
+
+# ===== Frontend =====
+# React / Vite
+*.lock
+*.map
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# ===== System =====
+*.swp
+*.swo
+*.orig
+*.rej
+*.bak
+*.backup
+*.tmp
+*.temp
+*.cache
+ehthumbs.db
+desktop.ini
+
+# ===== OS Specific =====
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# ===== Miscellaneous =====
+*.tgz
+*.zip
+*.tar
+*.gz
+*.7z
+*.rar
+
+# ===== IDE =====
+.vscode/
+.idea/
+*.iml
+
+# ===== Other =====
+# Local test, preview, or deployment folders
+test-cloudinary.js
+test/
+scripts/
+uploads/
